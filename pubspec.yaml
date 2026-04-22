@@ -1,0 +1,32 @@
+name: meshchat
+description: "Peer-to-peer Bluetooth LE mesh messaging — no internet required."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # BLE - flutter_blue_plus only (no beacon_broadcast)
+  flutter_blue_plus: ^1.32.12
+
+  # State management
+  provider: ^6.1.2
+
+  # Utilities
+  uuid: ^4.4.0
+  shared_preferences: ^2.3.2
+  permission_handler: ^11.3.1
+  intl: ^0.19.0
+  collection: ^1.18.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
